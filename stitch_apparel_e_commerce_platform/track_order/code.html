@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Order Tracking | ARCHIVE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,300;0,400;0,700;1,400&amp;family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#dbdad9",
+                    "primary": "#000000",
+                    "on-surface": "#1b1c1c",
+                    "error-container": "#ffdad6",
+                    "surface-container-high": "#e9e8e7",
+                    "on-primary": "#ffffff",
+                    "surface-tint": "#5f5e5e",
+                    "outline-variant": "#c4c7c7",
+                    "surface-container-low": "#f5f3f3",
+                    "primary-container": "#1c1b1b",
+                    "tertiary-fixed-dim": "#94d3c1",
+                    "on-background": "#1b1c1c",
+                    "on-secondary-fixed": "#1c1c19",
+                    "on-error-container": "#93000a",
+                    "on-secondary-fixed-variant": "#474743",
+                    "inverse-primary": "#c8c6c5",
+                    "surface-bright": "#fbf9f9",
+                    "secondary-container": "#e5e2dd",
+                    "inverse-surface": "#303031",
+                    "tertiary-fixed": "#afefdd",
+                    "tertiary-container": "#00201a",
+                    "surface-variant": "#e4e2e2",
+                    "on-error": "#ffffff",
+                    "on-secondary-container": "#656461",
+                    "on-surface-variant": "#444748",
+                    "error": "#ba1a1a",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed-dim": "#c9c6c2",
+                    "secondary": "#5f5e5b",
+                    "inverse-on-surface": "#f2f0f0",
+                    "background": "#fbf9f9",
+                    "on-primary-fixed": "#1c1b1b",
+                    "surface-container-highest": "#e4e2e2",
+                    "on-tertiary": "#ffffff",
+                    "surface-container": "#efeded",
+                    "surface-container-lowest": "#ffffff",
+                    "outline": "#747878",
+                    "on-primary-container": "#858383",
+                    "on-tertiary-fixed-variant": "#065043",
+                    "tertiary": "#000000",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "surface": "#fbf9f9",
+                    "on-tertiary-fixed": "#00201a",
+                    "on-primary-fixed-variant": "#474746",
+                    "primary-fixed": "#e5e2e1",
+                    "on-tertiary-container": "#518f7f",
+                    "secondary-fixed": "#e5e2dd"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-max": "1440px",
+                    "margin-mobile": "16px",
+                    "gutter": "24px",
+                    "margin-desktop": "64px",
+                    "section-gap": "128px",
+                    "unit": "8px"
+            },
+            "fontFamily": {
+                    "h1": ["Noto Serif"],
+                    "body-md": ["Manrope"],
+                    "label-caps": ["Manrope"],
+                    "h2": ["Noto Serif"],
+                    "h3": ["Noto Serif"],
+                    "body-lg": ["Manrope"]
+            },
+            "fontSize": {
+                    "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                    "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { background-color: #F5F2ED; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-on-background selection:bg-secondary-container">
+<!-- TopAppBar Shell -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-[#F5F2ED] dark:bg-stone-950 border-b border-stone-200 dark:border-stone-800">
+<div class="flex items-center gap-4">
+<button class="hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined text-stone-900 dark:text-stone-100" data-icon="menu">menu</span>
+</button>
+</div>
+<h1 class="text-2xl font-light tracking-[0.4em] text-stone-900 dark:text-stone-100 font-['Noto_Serif'] uppercase">ARCHIVE</h1>
+<div class="flex items-center gap-4">
+<button class="hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined text-stone-900 dark:text-stone-100" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+</header>
+<main class="pt-24 pb-32 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Header Section -->
+<section class="mb-12">
+<div class="flex flex-col md:flex-row md:items-baseline justify-between gap-4 border-b border-stone-200 pb-8">
+<div>
+<span class="font-label-caps text-label-caps text-secondary mb-2 block uppercase">Order Tracking</span>
+<h2 class="font-h1 text-h1 text-primary">#ARC-928374</h2>
+</div>
+<div class="text-right">
+<p class="font-body-md text-secondary">Ordered on Oct 12, 2023</p>
+<p class="font-label-caps text-label-caps text-primary uppercase mt-1">Status: Shipped</p>
+</div>
+</div>
+</section>
+<!-- Tracking Visualizer -->
+<section class="mb-section-gap">
+<div class="relative py-12">
+<!-- Line -->
+<div class="absolute top-1/2 left-0 w-full h-[1px] bg-stone-300 -translate-y-1/2"></div>
+<div class="absolute top-1/2 left-0 w-2/3 h-[2px] bg-primary -translate-y-1/2 transition-all duration-1000"></div>
+<!-- Milestones -->
+<div class="relative flex justify-between">
+<!-- Step 1 -->
+<div class="flex flex-col items-center gap-4 bg-[#F5F2ED] px-4">
+<div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center border-4 border-[#F5F2ED] z-10">
+<span class="material-symbols-outlined text-lg" data-icon="check" style="font-variation-settings: 'wght' 700;">check</span>
+</div>
+<div class="text-center">
+<p class="font-label-caps text-label-caps text-primary uppercase">Order Placed</p>
+<p class="text-[10px] text-secondary mt-1">Oct 12, 09:30 AM</p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col items-center gap-4 bg-[#F5F2ED] px-4">
+<div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center border-4 border-[#F5F2ED] z-10">
+<span class="material-symbols-outlined text-lg" data-icon="inventory_2" style="font-variation-settings: 'wght' 700;">inventory_2</span>
+</div>
+<div class="text-center">
+<p class="font-label-caps text-label-caps text-primary uppercase">Processing</p>
+<p class="text-[10px] text-secondary mt-1">Oct 12, 11:45 AM</p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col items-center gap-4 bg-[#F5F2ED] px-4">
+<div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center border-4 border-[#F5F2ED] z-10">
+<span class="material-symbols-outlined text-lg" data-icon="local_shipping" style="font-variation-settings: 'wght' 700;">local_shipping</span>
+</div>
+<div class="text-center">
+<p class="font-label-caps text-label-caps text-primary uppercase">Shipped</p>
+<p class="text-[10px] text-secondary mt-1">Oct 14, 02:15 PM</p>
+</div>
+</div>
+<!-- Step 4 -->
+<div class="flex flex-col items-center gap-4 bg-[#F5F2ED] px-4">
+<div class="w-10 h-10 rounded-full bg-stone-200 text-stone-400 flex items-center justify-center border-4 border-[#F5F2ED] z-10">
+<span class="material-symbols-outlined text-lg" data-icon="package_2">package_2</span>
+</div>
+<div class="text-center">
+<p class="font-label-caps text-label-caps text-stone-400 uppercase">Delivered</p>
+<p class="text-[10px] text-stone-400 mt-1">Estimated Oct 18</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Order Details (Left) -->
+<div class="lg:col-span-8 space-y-12">
+<div class="bg-surface-container-lowest p-8 md:p-12 shadow-[40px_40px_40px_rgba(0,0,0,0.04)]">
+<h3 class="font-h3 text-h3 mb-8 border-b border-stone-100 pb-4">Your Items</h3>
+<div class="space-y-8">
+<!-- Product Item 1 -->
+<div class="flex gap-6 group">
+<div class="w-32 h-40 bg-stone-100 overflow-hidden">
+<img alt="Cotton shirt" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up of a high-end white organic cotton button-down shirt with architectural tailoring details on a soft beige background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2vlichu2Sd85eYtOjjaJatY5Ff5g31Z6l9Hzp0SWbr-yBtqZ4jqcpkuz45d8LkYrgUMvtvUXXSRvqVzn0UuBgqfyXj4oFU8WlBOFgUxVuyVgRH5iWv1Drxi6sUJZWFIuVgQ59NdfpxKejqX3o74Gnm9fvQghUZJ5PpF_HnOXw7zTbYnYpzuH4zha6kBwRMFwBvpUogC9rWzeayvpNblrs3ITR0OOduy23I0Htyx_HXBGOEkel24RjhnS0rsIQjNaHc6VArdcsshg"/>
+</div>
+<div class="flex-1 flex flex-col justify-between py-2">
+<div>
+<p class="font-body-lg text-body-lg text-primary">Sculptural Cotton Shirt</p>
+<p class="font-label-caps text-[10px] text-secondary mt-1 uppercase">Off-White / Size M</p>
+</div>
+<div class="flex justify-between items-end">
+<p class="text-secondary font-body-md italic">Qty: 1</p>
+<p class="font-h3 text-h3">$185.00</p>
+</div>
+</div>
+</div>
+<!-- Product Item 2 -->
+<div class="flex gap-6 group">
+<div class="w-32 h-40 bg-stone-100 overflow-hidden">
+<img alt="Silk scarf" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Elegant hand-rolled silk scarf with abstract geometric patterns in charcoal and cream draped over a minimalist stone plinth" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHruAowxOUje-o3fMuOLvXYy87DvBSlZvalUUiRg07TGRdFkWZj7oei1vdhoHEZ7Omg5PSPcy8VpjMrefZJ4O1X6OLxjORh8353H9sfBs6e1LteVtXqzTK8ZhgSQ1DjopENw2-krVcwpEpD4xD5H0r8jfxWWkZrgJSdjmmTpYmwIUPley4d5WnOuFf8ylsCpguTsjYYt9p-PdY-NcXI7Gkq7iqBmsqeKf5erI2-qxJXtWPOSdw16fLSNnMtT2ddRsy2UHW0oUqNFI"/>
+</div>
+<div class="flex-1 flex flex-col justify-between py-2">
+<div>
+<p class="font-body-lg text-body-lg text-primary">Architectural Silk Scarf</p>
+<p class="font-label-caps text-[10px] text-secondary mt-1 uppercase">Charcoal / One Size</p>
+</div>
+<div class="flex justify-between items-end">
+<p class="text-secondary font-body-md italic">Qty: 1</p>
+<p class="font-h3 text-h3">$120.00</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Shipping Map/Logistics Section -->
+<div class="bg-surface-container-lowest p-8 md:p-12 shadow-[40px_40px_40px_rgba(0,0,0,0.04)]">
+<h3 class="font-h3 text-h3 mb-6">Shipment Journey</h3>
+<div class="space-y-6">
+<div class="flex gap-4 items-start border-l-2 border-primary pl-6 py-2">
+<span class="font-label-caps text-label-caps text-primary">Today, 2:15 PM</span>
+<div>
+<p class="font-body-md font-semibold">Departed local sorting facility</p>
+<p class="text-secondary text-sm">Brooklyn, NY</p>
+</div>
+</div>
+<div class="flex gap-4 items-start border-l-2 border-stone-200 pl-6 py-2">
+<span class="font-label-caps text-label-caps text-secondary">Oct 13, 10:00 AM</span>
+<div>
+<p class="font-body-md text-stone-600">Arrived at sorting facility</p>
+<p class="text-secondary text-sm">Jersey City, NJ</p>
+</div>
+</div>
+<div class="flex gap-4 items-start border-l-2 border-stone-200 pl-6 py-2">
+<span class="font-label-caps text-label-caps text-secondary">Oct 12, 09:30 AM</span>
+<div>
+<p class="font-body-md text-stone-600">Order processing completed</p>
+<p class="text-secondary text-sm">ARCHIVE Distribution Center</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Summary (Right) -->
+<div class="lg:col-span-4 space-y-8">
+<!-- Delivery Info -->
+<div class="bg-primary text-on-primary p-8 md:p-10">
+<h4 class="font-label-caps text-label-caps mb-6 uppercase tracking-widest opacity-70">Delivery Address</h4>
+<p class="font-body-lg mb-1">Eleanor Vance</p>
+<p class="font-body-md opacity-80 leading-relaxed">
+                        842 Minimalist Way, Apt 4C<br/>
+                        Brooklyn, NY 11211<br/>
+                        United States
+                    </p>
+<div class="mt-8 pt-8 border-t border-white/20">
+<h4 class="font-label-caps text-label-caps mb-4 uppercase tracking-widest opacity-70">Tracking Number</h4>
+<div class="flex items-center justify-between">
+<p class="font-body-md font-mono">AR2930411029US</p>
+<button class="hover:opacity-50 transition-opacity">
+<span class="material-symbols-outlined text-sm" data-icon="content_copy">content_copy</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Support -->
+<div class="border border-stone-200 p-8 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-3xl mb-4 text-primary" data-icon="contact_support">contact_support</span>
+<h4 class="font-h3 text-h3 mb-2">Need Help?</h4>
+<p class="text-secondary text-sm mb-6">Our curators are available 24/7 to assist with your order delivery.</p>
+<button class="w-full py-4 border border-primary font-label-caps text-label-caps uppercase hover:bg-primary hover:text-white transition-colors duration-300">
+                        Contact Support
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar Shell -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-safe h-20 bg-[#F5F2ED]/90 dark:bg-stone-950/90 backdrop-blur-md border-t border-stone-200 dark:border-stone-800">
+<a class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-600 pt-2 hover:text-stone-900 dark:hover:text-stone-100 transition-all duration-500 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="home_max">home_max</span>
+<span class="font-['Manrope'] text-[10px] tracking-widest uppercase mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-600 pt-2 hover:text-stone-900 dark:hover:text-stone-100 transition-all duration-500 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+<span class="font-['Manrope'] text-[10px] tracking-widest uppercase mt-1">Collection</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-600 pt-2 hover:text-stone-900 dark:hover:text-stone-100 transition-all duration-500 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="local_mall">local_mall</span>
+<span class="font-['Manrope'] text-[10px] tracking-widest uppercase mt-1">Cart</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-900 dark:text-stone-50 font-bold border-t-2 border-stone-900 dark:border-stone-100 -mt-0.5 pt-2 transition-all duration-500 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Manrope'] text-[10px] tracking-widest uppercase mt-1">Account</span>
+</a>
+</nav>
+</body></html>

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#dbdad9",
+                    "primary": "#000000",
+                    "on-surface": "#1b1c1c",
+                    "error-container": "#ffdad6",
+                    "surface-container-high": "#e9e8e7",
+                    "on-primary": "#ffffff",
+                    "surface-tint": "#5f5e5e",
+                    "outline-variant": "#c4c7c7",
+                    "surface-container-low": "#f5f3f3",
+                    "primary-container": "#1c1b1b",
+                    "tertiary-fixed-dim": "#94d3c1",
+                    "on-background": "#1b1c1c",
+                    "on-secondary-fixed": "#1c1c19",
+                    "on-error-container": "#93000a",
+                    "on-secondary-fixed-variant": "#474743",
+                    "inverse-primary": "#c8c6c5",
+                    "surface-bright": "#fbf9f9",
+                    "secondary-container": "#e5e2dd",
+                    "inverse-surface": "#303031",
+                    "tertiary-fixed": "#afefdd",
+                    "tertiary-container": "#00201a",
+                    "surface-variant": "#e4e2e2",
+                    "on-error": "#ffffff",
+                    "on-secondary-container": "#656461",
+                    "on-surface-variant": "#444748",
+                    "error": "#ba1a1a",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed-dim": "#c9c6c2",
+                    "secondary": "#5f5e5b",
+                    "inverse-on-surface": "#f2f0f0",
+                    "background": "#fbf9f9",
+                    "on-primary-fixed": "#1c1b1b",
+                    "surface-container-highest": "#e4e2e2",
+                    "on-tertiary": "#ffffff",
+                    "surface-container": "#efeded",
+                    "surface-container-lowest": "#ffffff",
+                    "outline": "#747878",
+                    "on-primary-container": "#858383",
+                    "on-tertiary-fixed-variant": "#065043",
+                    "tertiary": "#000000",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "surface": "#fbf9f9",
+                    "on-tertiary-fixed": "#00201a",
+                    "on-primary-fixed-variant": "#474746",
+                    "primary-fixed": "#e5e2e1",
+                    "on-tertiary-container": "#518f7f",
+                    "secondary-fixed": "#e5e2dd"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-max": "1440px",
+                    "margin-mobile": "16px",
+                    "gutter": "24px",
+                    "margin-desktop": "64px",
+                    "section-gap": "128px",
+                    "unit": "8px"
+            },
+            "fontFamily": {
+                    "h1": ["Noto Serif"],
+                    "body-md": ["Manrope"],
+                    "label-caps": ["Manrope"],
+                    "h2": ["Noto Serif"],
+                    "h3": ["Noto Serif"],
+                    "body-lg": ["Manrope"]
+            },
+            "fontSize": {
+                    "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                    "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #F5F2ED;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-on-background selection:bg-tertiary-fixed selection:text-on-tertiary-fixed">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-[#F5F2ED] dark:bg-stone-950 border-b border-stone-200 dark:border-stone-800">
+<div class="flex items-center gap-4">
+<button class="hover:opacity-70 transition-opacity text-stone-900 dark:text-stone-100">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+<div class="text-2xl font-light tracking-[0.4em] text-stone-900 dark:text-stone-100 font-['Noto_Serif']">
+            ARCHIVE
+        </div>
+<div class="flex items-center gap-4">
+<button class="hover:opacity-70 transition-opacity text-stone-900 dark:text-stone-100">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+</header>
+<main class="pt-16 pb-32 max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop">
+<!-- Category Header -->
+<section class="py-section-gap flex flex-col md:flex-row justify-between items-end gap-gutter">
+<div class="max-w-2xl">
+<span class="font-label-caps text-label-caps text-secondary uppercase mb-4 block">Selected Material</span>
+<h1 class="font-h1 text-h1 text-primary mb-6">Cotton</h1>
+<p class="font-body-lg text-body-lg text-secondary leading-relaxed">
+                    Our organic cotton collection celebrates the purity of natural fibers. Architectural silhouettes designed for breathability, comfort, and enduring style.
+                </p>
+</div>
+<div class="flex flex-col items-end gap-4">
+<button class="group flex items-center gap-3 py-3 px-6 border border-primary hover:bg-primary hover:text-on-primary transition-all duration-300">
+<span class="material-symbols-outlined" data-icon="straighten">straighten</span>
+<span class="font-label-caps text-label-caps uppercase">Cotton Size Guide</span>
+</button>
+</div>
+</section>
+<!-- Filters & Sort -->
+<section class="mb-12 flex flex-wrap gap-4 items-center justify-between border-b border-stone-200 pb-8">
+<div class="flex gap-4">
+<div class="bg-secondary-container px-4 py-2 flex items-center gap-2">
+<span class="font-label-caps text-label-caps">SHIRTS</span>
+<span class="material-symbols-outlined text-sm" data-icon="close">close</span>
+</div>
+<div class="bg-secondary-container px-4 py-2 flex items-center gap-2">
+<span class="font-label-caps text-label-caps">DRESSES</span>
+<span class="material-symbols-outlined text-sm" data-icon="close">close</span>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<button class="font-label-caps text-label-caps uppercase flex items-center gap-2">
+                    Sort by: Featured
+                    <span class="material-symbols-outlined" data-icon="expand_more">expand_more</span>
+</button>
+</div>
+</section>
+<!-- Product Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-gutter gap-y-16">
+<!-- Product 1 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[3/4] overflow-hidden bg-stone-100 mb-6">
+<img alt="Organic Cotton Shirt" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Minimalist studio shot of a crisp white organic cotton button-up shirt with sharp collar and architectural tailoring against a soft beige background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZYj0SKKKYx3u09xSPrkYeuqT6JibgYHJi8ggaQYw58PQct-9eV-iDfZ4rjG48vjAc4OL_N2xWlI84aVs42fq09gbRgBuWrQCMN9DPiFusSuAT_PKk-BscWFfForfh9HtxQ4yGZKo02vzIqbRdScsJq2kjXsdtMTtv1DE-SpR82HzVrTkUA-wDJCRbSpm2LRQBPFXLTPvQkFBqY8rWNUejW1QuJ10eiyG0KVRRdtqnNCOh7Md56HXLrSVvzpvCs7a8yDoV-fu4gTE"/>
+<div class="absolute bottom-4 left-4">
+<span class="bg-white/90 backdrop-blur px-3 py-1 font-label-caps text-[10px] tracking-widest uppercase">New Arrival</span>
+</div>
+</div>
+<div class="space-y-1">
+<h3 class="font-h3 text-xl font-['Noto_Serif'] text-primary">Sculptural Poplin Shirt</h3>
+<p class="font-body-md text-secondary uppercase text-sm tracking-widest">Organic Cotton</p>
+<p class="font-body-md text-primary pt-2">$185.00</p>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[3/4] overflow-hidden bg-stone-100 mb-6">
+<img alt="Minimalist Cotton Dress" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A woman wearing a flowing floor-length black cotton maxi dress with a clean minimalist silhouette in a sun-drenched architectural space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAU_PLVa1wFoSlJ_byDUiReChU93IYaYONF4Hu95tR-adl1aRRtXjJtY-g76nnqaRH610OWuiaK0bg-HOZwDOLgDTXYxR2ZkW9zGKm79c9zYu_adqQ8fFKIgt-JnmUh81ipgde1mnArvmmDF4eF1HqC9Y6g4C_CY8lrfnMPlPx_m7XDLixHEBuHENUut-p5kUt1yUyXc0PSn4cBVRDgkwT5F7FekIGf8RoUJfFwEwbtvhuqLg-55XkV5QWeeOD649yYXt6NTzl_anA"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-h3 text-xl font-['Noto_Serif'] text-primary">Column Maxi Dress</h3>
+<p class="font-body-md text-secondary uppercase text-sm tracking-widest">Mercerized Cotton</p>
+<p class="font-body-md text-primary pt-2">$240.00</p>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[3/4] overflow-hidden bg-stone-100 mb-6">
+<img alt="Fine Knit Cotton Tee" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Close-up of a high-quality oatmeal colored cotton knit t-shirt texture with soft morning light highlighting the fine weave and premium finish" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwMaC_S4Mam0VLrRNATSA0O3eWmw1zaRiDcbkEyFNmsWq6Xr869cY5EzXcMvlD4Pt_gcgVUYPRqxx-YVoRBccHw2ovLt82f3C3macxJ_LX4fmEBFwMXJ_9FKV11OTDWQfQ5fIjrHpW68BgHu03JR45Sq6JkwUQMKtPyeXjkGZPtb6Octd-ZAnMolca07iIg7oyiZCrm6_rXwklbddyjCn6BB1SZbnXlO3p7_HgrWNRc0wJqR4WnxH_MN0QH_np6cLV1FSbh-ZnGq0"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-h3 text-xl font-['Noto_Serif'] text-primary">Essential Ribbed Tee</h3>
+<p class="font-body-md text-secondary uppercase text-sm tracking-widest">Supima Cotton</p>
+<p class="font-body-md text-primary pt-2">$95.00</p>
+</div>
+</div>
+<!-- Product 4 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[3/4] overflow-hidden bg-stone-100 mb-6">
+<img alt="Cotton Overshirt" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A structured olive green heavy cotton overshirt styled over a cream knit, captured in soft outdoor overcast lighting for a moody aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9S9mxz6w5hy4Bk2ENr441Zap_cb-roXiSCW_Xjfm-br506ftxuhD1MsZELAfmLe1AB79_SJ3jtPGNq1VDhQ6-BZNTIl6YWWyvOtVCDlAIzKwPdfu1sYKA05OQ6_h6BZRUD0mj7A6fVqhHWgJElkegVPVzVjqT1LpKhxXVKYqZkcRFF9cwtJoXnb1i2Uw-CMdJV4-MbXTaTTHi2wxj4-DDT8oM0qWzBqKZWOuVjwmM7kK3IQ25GXdWSX2CueYH_d31sWdQEG183Nw"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-h3 text-xl font-['Noto_Serif'] text-primary">Utility Canvas Overshirt</h3>
+<p class="font-body-md text-secondary uppercase text-sm tracking-widest">Heavy Drill Cotton</p>
+<p class="font-body-md text-primary pt-2">$210.00</p>
+</div>
+</div>
+<!-- Product 5 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[3/4] overflow-hidden bg-stone-100 mb-6">
+<img alt="Cotton Wrap Dress" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="An ethereal light blue cotton wrap dress with voluminous sleeves hanging on a minimalist brass rail against a white gallery wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjk0JYKcZaclRDNwlZ8de-e86XQrr_9Is9N2_nXSksQ16GZL1BKRbcPWlFT3VjpWVk7ktUHr5zBkMJ1ZMmyF7IwZf7q2ZUA7IQAxb_AEFUsNrlevjh2AHYgiPchB08sJKu77_pJNx48EuarfRiRRTOHS4h0uiYU6GlrMVD1_athGi5-E2qzL5EzYRfXEyrOL_f2K84UkfZ7dLaptO2efQcaBat9rqQCfSs6n6uARxYliyZhS2ZMrqyCJY5fMWmKEuZkr9yUyRbhR8"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-h3 text-xl font-['Noto_Serif'] text-primary">A-Line Wrap Dress</h3>
+<p class="font-body-md text-secondary uppercase text-sm tracking-widest">Organic Voile Cotton</p>
+<p class="font-body-md text-primary pt-2">$275.00</p>
+</div>
+</div>
+<!-- Product 6 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[3/4] overflow-hidden bg-stone-100 mb-6">
+<img alt="Black Cotton T-shirt" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Premium black heavy cotton t-shirt with a structured boxy fit displayed on a minimalist wooden hanger" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2tUyBCIyp2wBzs38877TcnJ9yVFgjB7be4452DxHbQx6nMTABeHGkUgk7-jQPiLTy28U9Mvnda2BAfaammUWor1f4axYFG7QWms5o21tYjJhlsW0L7vReSe_i0a5gisJwns5xLr-ACjRzBzY5zJWWuDo8ce0JJFaXsA7eTYb613_J-2AObOIdWYEKIKg0OsKSvTKXP4cu-OL0I17v_Kg9fG6K9WwY-TXXUEh-caD_AFEGWjMYaXyZlK4Y6pF4D1VOiBnl7_Oezfo"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-h3 text-xl font-['Noto_Serif'] text-primary">Heavyweight Boxy Tee</h3>
+<p class="font-body-md text-secondary uppercase text-sm tracking-widest">Brushed Cotton</p>
+<p class="font-body-md text-primary pt-2">$80.00</p>
+</div>
+</div>
+</section>
+<!-- Pagination -->
+<div class="mt-section-gap flex justify-center items-center gap-8 border-t border-stone-200 pt-12">
+<button class="font-label-caps text-label-caps uppercase flex items-center gap-2 opacity-30 cursor-not-allowed">
+<span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+                Previous
+            </button>
+<div class="flex gap-6">
+<span class="font-label-caps text-label-caps text-primary border-b-2 border-primary">01</span>
+<span class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors cursor-pointer">02</span>
+<span class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors cursor-pointer">03</span>
+</div>
+<button class="font-label-caps text-label-caps uppercase flex items-center gap-2 hover:opacity-70 transition-opacity">
+                Next
+                <span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</main>
+<!-- BottomNavBar (Visible on Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-safe h-20 bg-[#F5F2ED]/90 dark:bg-stone-950/90 backdrop-blur-md border-t border-stone-200 dark:border-stone-800">
+<a class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-600 pt-2" href="#">
+<span class="material-symbols-outlined" data-icon="home_max">home_max</span>
+<span class="font-['Manrope'] text-[10px] tracking-widest uppercase mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-900 dark:text-stone-50 font-bold border-t-2 border-stone-900 dark:border-stone-100 -mt-0.5 pt-2" href="#">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+<span class="font-['Manrope'] text-[10px] tracking-widest uppercase mt-1">Collection</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-600 pt-2" href="#">
+<span class="material-symbols-outlined" data-icon="local_mall">local_mall</span>
+<span class="font-['Manrope'] text-[10px] tracking-widest uppercase mt-1">Cart</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-600 pt-2" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Manrope'] text-[10px] tracking-widest uppercase mt-1">Account</span>
+</a>
+</nav>
+<!-- Navigation Drawer (Conceptual for the menu button) -->
+<div class="hidden fixed inset-0 z-[100]" id="drawer">
+<div class="absolute inset-0 bg-primary/20 backdrop-blur-sm"></div>
+<aside class="fixed inset-y-0 left-0 z-[60] flex flex-col p-8 bg-white dark:bg-stone-900 w-80 shadow-2xl">
+<div class="flex justify-between items-center mb-12">
+<span class="font-['Noto_Serif'] text-xl italic text-stone-900 dark:text-stone-100 uppercase tracking-widest">Categories</span>
+<button class="material-symbols-outlined">close</button>
+</div>
+<nav class="space-y-6">
+<a class="block text-stone-900 dark:text-stone-50 bg-stone-100 dark:bg-stone-800 p-4 font-['Manrope'] tracking-tighter text-lg" href="#">Cotton</a>
+<a class="block text-stone-500 dark:text-stone-400 hover:bg-stone-50 dark:hover:bg-stone-800/50 p-4 font-['Manrope'] tracking-tighter text-lg" href="#">Nylon</a>
+<a class="block text-stone-500 dark:text-stone-400 hover:bg-stone-50 dark:hover:bg-stone-800/50 p-4 font-['Manrope'] tracking-tighter text-lg" href="#">Silk</a>
+<a class="block text-stone-500 dark:text-stone-400 hover:bg-stone-50 dark:hover:bg-stone-800/50 p-4 font-['Manrope'] tracking-tighter text-lg flex items-center gap-2" href="#">
+<span class="material-symbols-outlined" data-icon="straighten">straighten</span>
+                    Size Guide
+                </a>
+</nav>
+</aside>
+</div>
+</body></html>
